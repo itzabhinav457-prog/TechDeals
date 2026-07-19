@@ -1,0 +1,147 @@
+/* ==========================================
+   CATEGORIES SECTION
+========================================== */
+
+.categories{
+
+    padding:80px 60px;
+
+    text-align:center;
+
+    background:#121212;
+
+}
+
+.categories h2{
+
+    margin-bottom:40px;
+
+    font-size:35px;
+
+    color:white;
+
+}
+
+/* ==========================================
+   CATEGORY CONTAINER
+========================================== */
+
+.category-container{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+    flex-wrap:wrap;
+
+}
+
+/* ==========================================
+   CATEGORY LINK
+========================================== */
+
+.category-link{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+/* ==========================================
+   CATEGORY CARD
+========================================== */
+
+.category-card{
+
+    width:220px;
+
+    height:220px;
+
+    background:rgba(30,30,30,.85);
+
+    backdrop-filter:blur(15px);
+
+    -webkit-backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:22px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    box-shadow:
+
+        0 10px 30px rgba(0,0,0,.35);
+
+    color:white;
+
+}
+
+/* ==========================================
+   CATEGORY ICON
+========================================== */
+
+.category-card i{
+
+    font-size:60px;
+
+    color:#ff9800;
+
+    margin-bottom:20px;
+
+    transition:.35s;
+
+}
+
+/* ==========================================
+   CATEGORY TITLE
+========================================== */
+
+.category-card h3{
+
+    font-size:24px;
+
+    font-weight:700;
+
+    color:white;
+
+}
+
+/* ==========================================
+   HOVER EFFECTS
+========================================== */
+
+.category-card:hover{
+
+    transform:translateY(-12px) scale(1.04);
+
+    border-color:#ff9800;
+
+    box-shadow:
+
+        0 20px 45px rgba(0,0,0,.45),
+
+        0 0 25px rgba(255,152,0,.25);
+
+}
+
+.category-card:hover i{
+
+    transform:scale(1.2) rotate(-8deg);
+
+    color:#ffb300;
+
+}

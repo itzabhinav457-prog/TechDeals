@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TechDeals Admin Dashboard</title>
+
+<link rel="stylesheet" href="../css/dashboard.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="admin-layout">
+
+<!-- ========================= -->
+<!-- Sidebar -->
+<!-- ========================= -->
+
+<aside class="admin-sidebar">
+
+<div class="sidebar-logo">
+
+<i class="fa-solid fa-bolt"></i>
+
+<span>TechDeals</span>
+
+</div>
+
+<div class="admin-profile">
+
+<img
+id="profileImage"
+src="https://ui-avatars.com/api/?name=Admin&background=ff9800&color=ffffff">
+
+<h3 id="userName">Administrator</h3>
+
+<p id="userEmail">Loading...</p>
+
+</div>
+
+<nav class="sidebar-menu">
+
+<a href="dashboard.html" class="active">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</a>
+
+<a href="add-product.html">
+
+<i class="fa-solid fa-plus"></i>
+
+Add Product
+
+</a>
+
+<a href="manage-products.html">
+
+<i class="fa-solid fa-box"></i>
+
+Manage Products
+
+</a>
+
+<a href="../index.html">
+
+<i class="fa-solid fa-globe"></i>
+
+Visit Website
+
+</a>
+
+</nav>
+
+<div class="sidebar-bottom">
+
+<a href="#" id="logoutBtn">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Logout
+
+</a>
+
+</div>
+
+</aside>
+
+<!-- ========================= -->
+<!-- Main -->
+<!-- ========================= -->
+
+<main class="admin-content">
+
+<div class="dashboard-header">
+
+<div>
+
+<h1>Welcome Back 👋</h1>
+
+<p>Manage your affiliate store from one place.</p>
+
+</div>
+
+<div class="header-badge">
+
+Affiliate Dashboard
+
+</div>
+
+</div>
+
+<!-- ========================= -->
+<!-- Statistics -->
+<!-- ========================= -->
+
+<section class="stats-grid">
+
+<div class="stat-card">
+
+<div class="stat-icon">
+
+<i class="fa-solid fa-box"></i>
+
+</div>
+
+<div>
+
+<h4>Total Products</h4>
+
+<h2 id="totalProducts">0</h2>
+
+</div>
+
+</div>
+
+<div class="stat-card">
+
+<div class="stat-icon">
+
+<i class="fa-solid fa-hand-pointer"></i>
+
+</div>
+
+<div>
+
+<h4>Total Clicks</h4>
+
+<h2 id="totalClicks">0</h2>
+
+</div>
+
+</div>
+
+<div class="stat-card">
+
+<div class="stat-icon">
+
+<i class="fa-solid fa-fire"></i>
+
+</div>
+
+<div>
+
+<h4>Most Clicked</h4>
+
+<h2 id="topProduct">-</h2>
+
+</div>
+
+</div>
+
+<div class="stat-card">
+
+<div class="stat-icon">
+
+<i class="fa-solid fa-building"></i>
+
+</div>
+
+<div>
+
+<h4>Top Brand</h4>
+
+<h2 id="topBrand">-</h2>
+
+</div>
+
+</div>
+
+<div class="stat-card">
+
+<div class="stat-icon">
+
+<i class="fa-solid fa-calendar-day"></i>
+
+</div>
+
+<div>
+
+<h4>Today's Clicks</h4>
+
+<h2 id="todayClicks">0</h2>
+
+</div>
+
+</div>
+
+<div class="stat-card">
+
+<div class="stat-icon">
+
+<i class="fa-solid fa-chart-line"></i>
+
+</div>
+
+<div>
+
+<h4>Monthly Clicks</h4>
+
+<h2 id="monthClicks">0</h2>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- Quick Actions -->
+<!-- ========================= -->
+
+<section class="quick-actions">
+
+<h2>Quick Actions</h2>
+
+<div class="action-grid">
+
+<a href="add-product.html" class="action-card">
+
+<i class="fa-solid fa-plus"></i>
+
+<h3>Add Product</h3>
+
+<p>Create a new affiliate listing.</p>
+
+</a>
+
+<a href="manage-products.html" class="action-card">
+
+<i class="fa-solid fa-pen"></i>
+
+<h3>Manage Products</h3>
+
+<p>Edit, update or delete products.</p>
+
+</a>
+
+<a href="../products.html" class="action-card">
+
+<i class="fa-solid fa-store"></i>
+
+<h3>View Products</h3>
+
+<p>Preview all affiliate products.</p>
+
+</a>
+
+<a href="../index.html" class="action-card">
+
+<i class="fa-solid fa-eye"></i>
+
+<h3>Visit Website</h3>
+
+<p>Open the public website.</p>
+
+</a>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- Analytics -->
+<!-- ========================= -->
+
+<section class="dashboard-panel">
+
+<h2>Affiliate Analytics</h2>
+
+<p>
+
+Monitor product performance, affiliate clicks and popular brands.
+
+As your visitors click Amazon or Flipkart links,
+
+your statistics will automatically update.
+
+</p>
+
+</section>
+
+<!-- ========================= -->
+<!-- Recent Activity -->
+<!-- ========================= -->
+
+<section class="dashboard-panel">
+
+<h2>Recent Activity</h2>
+
+<div id="recentActivity">
+
+<p>No recent activity yet.</p>
+
+</div>
+
+</section>
+
+</main>
+
+</div>
+
+<script type="module" src="../js/dashboard.js"></script>
+
+</body>
+
+</html>

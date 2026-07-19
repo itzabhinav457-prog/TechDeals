@@ -1,0 +1,291 @@
+/* ==========================================
+   HERO SECTION
+========================================== */
+
+
+
+
+.categories{
+
+    position:relative;
+
+    z-index:5;
+
+    background:#121212;
+
+    padding:70px 0;
+}
+
+.categories h2{
+
+    position:relative;
+
+    z-index:10;
+
+    filter:none;
+
+    backdrop-filter:none;
+
+    color:#fff;
+}
+.hero{
+    min-height:80vh;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    
+    position:relative;
+    overflow:hidden;
+
+
+    text-align:center;
+
+   background:
+linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.65)),
+url("../images/hero-bg3.png");
+
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+    color:white;
+
+    
+    padding-top:180px;
+    padding-bottom:80px;
+    padding-left:20px;
+    padding-right:20px;
+}
+
+
+.hero::before{
+    content:"";
+    position:absolute;
+    inset:0;
+
+    background:
+        linear-gradient(to bottom,
+        rgba(0,0,0,.15),
+        rgba(0,0,0,.35));
+
+    backdrop-filter:blur(2px);
+
+    z-index:1;
+}
+
+.hero > *{
+    position:relative;
+    z-index:2;
+}
+
+.hero h1{
+
+    font-size:70px;
+
+    font-weight:800;
+
+    margin-bottom:20px;
+
+    background:linear-gradient(90deg,#ffffff,#d9d9d9);
+
+    -webkit-background-clip:text;
+
+    -webkit-text-fill-color:transparent;
+
+}
+
+.hero p{
+
+    font-size:24px;
+
+    color:#bdbdbd;
+
+    margin-bottom:40px;
+
+}
+
+/* ==========================================
+   HERO BUTTON
+========================================== */
+
+.hero button{
+
+    background:linear-gradient(135deg,#ff9800,#ffb300);
+
+    color:white;
+
+    padding:18px 45px;
+
+    border:none;
+
+    border-radius:12px;
+
+    font-size:20px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+.hero button:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:
+
+        0 15px 35px rgba(255,152,0,.35);
+
+}
+
+/* ==========================================
+   HERO FILTER
+========================================== */
+
+.hero-filter{
+    display:flex;
+    align-items:flex-end;
+    gap:20px;
+
+    padding:25px 30px;
+
+    background:rgba(20,20,20,.55);
+
+    backdrop-filter:blur(16px);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    border-radius:20px;
+
+    box-shadow:
+        0 15px 40px rgba(0,0,0,.45);
+
+    width:fit-content;
+
+    margin:auto;
+    margin-top:40px;
+}
+
+/* ==========================================
+   FILTER ITEM
+========================================== */
+
+.filter-item{
+
+    display:flex;
+
+    flex-direction:column;
+
+    color:white;
+
+}
+
+.filter-item label{
+
+    color:white;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    margin-bottom:8px;
+
+    letter-spacing:.5px;
+
+}
+
+.filter-item select{
+
+    width:190px;
+
+    padding:14px 16px;
+
+    border-radius:12px;
+
+    border:1px solid rgba(255,255,255,.15);
+
+    background:rgba(255,255,255,.08);
+
+    color:#fff;
+
+    font-size:15px;
+
+    backdrop-filter:blur(10px);
+
+    transition:.3s;
+}
+
+.filter-item select:hover{
+
+    border-color:#ff9800;
+
+    background:rgba(255,255,255,.12);
+}
+
+.filter-item select:focus{
+
+    border-color:#ff9800;
+
+    box-shadow:
+
+        0 0 0 4px rgba(255,152,0,.2);
+
+}
+
+.filter-item select option{
+
+    background:#1b1b1b;
+
+    color:white;
+
+}
+
+/* ==========================================
+   SHOP NOW BUTTON
+========================================== */
+
+#shopNowBtn{
+
+    background:#ff9800;
+
+    color:white;
+
+    border-radius:12px;
+
+    padding:14px 35px;
+
+    transition:.3s;
+}
+
+#shopNowBtn:hover{
+
+    background:#ff8800;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 25px rgba(255,152,0,.35);
+}
+
+#clearFilters{
+
+    padding:14px 35px;
+
+    border-radius:12px;
+
+    border:1px solid rgba(255,255,255,.2);
+
+    background:rgba(255,255,255,.08);
+
+    color:white;
+
+    transition:.3s;
+}
+
+#clearFilters:hover{
+
+    background:rgba(255,255,255,.15);
+}

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Add Product | TechDeals Admin</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        <h2>⚡ TechDeals Admin</h2>
+    </div>
+
+    <nav>
+
+        <a href="dashboard.html">Dashboard</a>
+
+        <a href="../index.html">Website</a>
+
+    </nav>
+
+</header>
+
+<div class="add-product">
+
+    <h1>Add New Product</h1>
+
+    <form>
+
+        <!-- ========================= -->
+        <!-- Basic Information -->
+        <!-- ========================= -->
+
+        <h3>Basic Information</h3>
+
+        <input id="name" type="text" placeholder="Product Name">
+
+        <input id="price" type="number" placeholder="Price">
+
+        <input id="oldPrice" type="number" placeholder="Old Price">
+
+        <select id="category">
+
+            <option value="">Select Category</option>
+
+            <option>Laptops</option>
+
+            <option>Mobiles</option>
+
+            <option>Headphones</option>
+
+            <option>Smart Watches</option>
+
+            <option>Monitors</option>
+
+        </select>
+
+        <input id="image" type="text" placeholder="Image URL">
+
+        <input id="link" type="text" placeholder="Amazon Affiliate Link">
+
+        <textarea
+            id="description"
+            placeholder="Product Description">
+        </textarea>
+
+        <!-- ========================= -->
+        <!-- Rating -->
+        <!-- ========================= -->
+
+        <h3>Rating</h3>
+
+        <input
+            id="rating"
+            type="number"
+            step="0.1"
+            placeholder="Rating (4.8)">
+
+        <input
+            id="reviews"
+            type="number"
+            placeholder="Number of Reviews">
+
+        <!-- ========================= -->
+        <!-- Deal -->
+        <!-- ========================= -->
+
+        <h3>Deal Information</h3>
+
+        <select id="badge">
+
+            <option value="Hot Deal">🔥 Hot Deal</option>
+
+            <option value="Best Seller">⭐ Best Seller</option>
+
+            <option value="New Arrival">🆕 New Arrival</option>
+
+            <option value="Premium Pick">💎 Premium Pick</option>
+
+        </select>
+
+        <select id="stock">
+
+            <option value="In Stock">🟢 In Stock</option>
+
+            <option value="Limited Stock">🟡 Limited Stock</option>
+
+            <option value="Out of Stock">🔴 Out of Stock</option>
+
+        </select>
+
+        <!-- ========================= -->
+        <!-- Specifications -->
+        <!-- ========================= -->
+
+        <h3>Product Specifications</h3>
+
+        <input id="brand" type="text" placeholder="Brand">
+
+        <input id="processor" type="text" placeholder="Processor">
+
+        <input id="ram" type="text" placeholder="RAM">
+
+        <input id="storage" type="text" placeholder="Storage">
+
+        <input id="display" type="text" placeholder="Display">
+
+        <input id="graphics" type="text" placeholder="Graphics Card">
+
+        <input id="battery" type="text" placeholder="Battery">
+
+        <input id="weight" type="text" placeholder="Weight">
+
+        <input id="os" type="text" placeholder="Operating System">
+
+        <input id="warranty" type="text" placeholder="Warranty">
+
+        <button id="saveBtn" type="button">
+
+            Add Product
+
+        </button>
+
+    </form>
+
+</div>
+
+<script type="module" src="../js/admin.js"></script>
+
+</body>
+</html>

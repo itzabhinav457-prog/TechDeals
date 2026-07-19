@@ -1,0 +1,647 @@
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+TechDeals Admin V2
+</title>
+
+<meta
+name="theme-color"
+content="#0B1220">
+
+<link
+rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link
+rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link
+href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+<link
+rel="stylesheet"
+href="../css/dashboard2.css">
+
+<link
+rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<script
+src="https://cdn.jsdelivr.net/npm/chart.js">
+</script>
+
+</head>
+<body>
+
+<div class="dashboard">
+
+<!-- ========================= -->
+<!-- Sidebar -->
+<!-- ========================= -->
+
+<aside class="sidebar">
+
+<div class="logo">
+
+<i class="fa-solid fa-bolt"></i>
+
+<span>
+
+TechDeals
+
+</span>
+
+</div>
+
+<ul>
+
+    <li class="active">
+        <a href="dashboard2.html">
+            <i class="fa-solid fa-chart-pie"></i>
+            <span>Dashboard</span>
+        </a>
+    </li>
+
+    <li>
+        <a href="manage-products.html">
+            <i class="fa-solid fa-box"></i>
+            <span>Products</span>
+        </a>
+    </li>
+
+    <li>
+        <a href="add-product.html">
+            <i class="fa-solid fa-plus"></i>
+            <span>Add Product</span>
+        </a>
+    </li>
+
+    <li>
+        <a href="analytics.html">
+            <i class="fa-solid fa-chart-line"></i>
+            <span>Analytics</span>
+        </a>
+    </li>
+
+    <li>
+        <a href="wishlist.html">
+            <i class="fa-solid fa-heart"></i>
+            <span>Wishlist</span>
+        </a>
+    </li>
+
+    <li>
+        <a href="settings.html">
+            <i class="fa-solid fa-gear"></i>
+            <span>Settings</span>
+        </a>
+    </li>
+
+</ul>
+
+<button id="logoutBtn">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Logout
+
+</button>
+
+</aside>
+<main class="main">
+
+<header class="topbar">
+
+<div class="top-left">
+
+<button class="menu-btn">
+
+<i class="fa-solid fa-bars"></i>
+
+</button>
+
+<div>
+
+<h1>
+
+Welcome Back,
+
+<span id="userName">
+
+Admin
+
+</span>
+
+👋
+
+</h1>
+
+<p id="currentDate">
+
+Loading...
+
+</p>
+
+</div>
+
+</div>
+
+<div class="top-right">
+
+<div class="search-box">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+<input
+type="text"
+placeholder="Search...">
+
+</div>
+
+<button class="circle-btn">
+
+<i class="fa-solid fa-bell"></i>
+
+</button>
+
+<button class="circle-btn">
+
+<i class="fa-solid fa-moon"></i>
+
+</button>
+
+<img
+
+id="profileImage"
+
+class="profile-avatar"
+
+src="https://ui-avatars.com/api/?name=Admin&background=ff9800&color=fff">
+
+</div>
+
+</header>
+<!-- ===================================== -->
+<!-- Hero Banner -->
+<!-- ===================================== -->
+
+<section class="hero-banner">
+
+    <div class="hero-left">
+
+        <h1>👋 Welcome back, <span id="heroName">Admin</span></h1>
+
+        <p>
+            Monitor your affiliate business in real time.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="add-product.html" class="hero-btn">
+
+<i class="fa-solid fa-plus"></i>
+
+Add Product
+
+</a>
+
+<a href="manage-products.html" class="hero-btn secondary">
+
+<i class="fa-solid fa-box"></i>
+
+Manage Products
+
+</a>
+
+        </div>
+
+    </div>
+
+    <div class="hero-right">
+
+        <div class="hero-stat">
+
+            <small>Website Status</small>
+
+            <h2 style="color:#22c55e;">🟢 LIVE</h2>
+
+        </div>
+
+        <div class="hero-stat">
+
+            <small>Last Updated</small>
+
+            <h3 id="lastUpdated">--</h3>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ===================================== -->
+<!-- Statistics -->
+<!-- ===================================== -->
+
+<section class="stats-grid">
+
+    <div class="stat-card orange">
+
+        <div>
+
+            <span>Total Products</span>
+
+            <h2 id="totalProducts">
+
+                0
+
+            </h2>
+
+            <small>
+
+                Active Listings
+
+            </small>
+
+        </div>
+
+        <i class="fa-solid fa-box"></i>
+
+    </div>
+
+    <div class="stat-card blue">
+
+        <div>
+
+            <span>Total Clicks</span>
+
+            <h2 id="totalClicks">
+
+                0
+
+            </h2>
+
+            <small>
+
+                Affiliate Traffic
+
+            </small>
+
+        </div>
+
+        <i class="fa-solid fa-hand-pointer"></i>
+
+    </div>
+
+    <div class="stat-card green">
+
+        <div>
+
+            <span>Today's Clicks</span>
+
+            <h2 id="todayClicks">
+
+                0
+
+            </h2>
+
+            <small>
+
+                Last 24 Hours
+
+            </small>
+
+        </div>
+
+        <i class="fa-solid fa-calendar-day"></i>
+
+    </div>
+
+    <div class="stat-card purple">
+
+        <div>
+
+            <span>Estimated Earnings</span>
+
+            <h2 id="estimatedEarnings">
+
+                ₹0
+
+            </h2>
+
+            <small>
+
+                Affiliate Revenue
+
+            </small>
+
+        </div>
+
+        <i class="fa-solid fa-indian-rupee-sign"></i>
+
+    </div>
+
+</section>
+<!-- ===================================== -->
+<!-- Analytics -->
+<!-- ===================================== -->
+
+<section class="analytics">
+
+    <div class="analytics-left">
+
+        <div class="section-title">
+
+            <h2>
+
+                Affiliate Click Analytics
+
+            </h2>
+
+        </div>
+
+        <canvas id="clickChart"></canvas>
+
+    </div>
+
+    <div class="analytics-right">
+
+        <div class="mini-widget">
+
+            <span>
+
+                Most Clicked Product
+
+            </span>
+
+            <h2 id="topProduct">
+
+                -
+
+            </h2>
+
+        </div>
+
+        <div class="mini-widget">
+
+            <span>
+
+                Top Brand
+
+            </span>
+
+            <h2 id="topBrand">
+
+                -
+
+            </h2>
+
+        </div>
+
+        <div class="mini-widget">
+
+            <span>
+
+                Monthly Clicks
+
+            </span>
+
+            <h2 id="monthClicks">
+
+                0
+
+            </h2>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ===================================== -->
+<!-- Bottom Dashboard -->
+<!-- ===================================== -->
+
+<section class="bottom-dashboard">
+
+    <!-- Recent Clicks -->
+
+   <div class="dashboard-card">
+
+    <div class="card-header">
+
+        <h2>🕒 Recent Activity</h2>
+
+        <button class="view-btn">
+
+            View All
+
+        </button>
+
+    </div>
+
+    <div id="recentClicks" class="recent-clicks">
+
+        Loading...
+
+    </div>
+
+</div>
+
+    <!-- Trending Products -->
+
+    <div class="dashboard-card">
+
+        <div class="card-header">
+
+            <h2>🔥 Trending Products</h2>
+
+        </div>
+
+        <div id="trendingProducts">
+
+            Loading...
+
+        </div>
+
+    </div>
+
+    
+</section>
+
+<!-- ===================================== -->
+<!-- Revenue + Brands -->
+<!-- ===================================== -->
+
+<section class="revenue-section">
+
+    <!-- Revenue Card -->
+
+    <div class="dashboard-card">
+
+        <div class="card-header">
+
+            <h2>💰 Estimated Revenue</h2>
+
+        </div>
+
+        <div class="revenue-box">
+
+            <h1 id="estimatedEarnings">
+
+                ₹0
+
+            </h1>
+
+            <span>
+
+                Based on Affiliate Clicks
+
+            </span>
+
+        </div>
+
+    </div>
+
+    <!-- Top Brands -->
+
+    <div class="dashboard-card">
+
+        <div class="card-header">
+
+            <h2>🏆 Top Brands</h2>
+
+        </div>
+
+        <div id="topBrands">
+
+            Loading...
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ===================================== -->
+<!-- Website Overview -->
+<!-- ===================================== -->
+
+<section class="website-overview dashboard-card">
+
+    <div class="dashboard-card">
+
+        <div class="card-header">
+
+            <h2>🌍 Website Overview</h2>
+
+        </div>
+
+        <div class="overview-grid">
+
+            <div class="overview-item">
+
+                <i class="fa-solid fa-globe"></i>
+
+                <span>
+
+                     Today's Visitors
+
+                </span>
+
+                <h3 id="visitorCount">
+
+                    0
+
+                </h3>
+
+            </div>
+
+            <div class="overview-item">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span>
+
+                     Published Products
+
+                </span>
+
+                <h3 id="productCount">
+
+                    0
+
+                </h3>
+
+            </div>
+
+            <div class="overview-item">
+
+                <i class="fa-solid fa-bolt"></i>
+
+                <span>
+
+                    Clicks
+
+                </span>
+
+                <h3 id="clickCount">
+
+                    0
+
+                </h3>
+
+            </div>
+
+            <div class="overview-item">
+
+                <i class="fa-solid fa-indian-rupee-sign"></i>
+
+                <span>
+
+                   Estimated Revenue
+
+                </span>
+
+                <h3 id="revenueCount">
+
+                    ₹0
+
+                </h3>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<footer class="dashboard-footer">
+
+<p>
+
+© 2025 TechDeals Admin Panel
+
+</p>
+
+</footer>
+</main>
+
+</div>
+
+
+
+<script
+type="module"
+src="../js/dashboard2.js">
+</script>
+
+</body>
+
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Create Account | TechDeals</title>
+
+<link rel="stylesheet" href="css/login.css">
+
+</head>
+
+<body>
+
+    <!-- Background Glow -->
+
+    <div class="bg-circle one"></div>
+    <div class="bg-circle two"></div>
+    <div class="bg-circle three"></div>
+
+    <!-- Register Card -->
+
+    <div class="login-card">
+
+        <h1>⚡ TechDeals</h1>
+        <p class="tagline">
+    Smart Shopping Starts Here
+</p>
+
+        <h2>Create Account</h2>
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Full Name">
+
+        <input
+            type="email"
+            id="email"
+            placeholder="Email Address">
+
+        <div class="password-box">
+
+    <input
+        type="password"
+        id="password"
+        placeholder="Password">
+
+    <span id="togglePassword">👁️</span>
+
+</div>
+       <div class="password-box">
+
+    <input
+        type="password"
+        id="confirmPassword"
+        placeholder="Confirm Password">
+
+    <span id="toggleConfirmPassword">👁️</span>
+
+</div>
+
+       <button id="registerBtn">
+
+    <span id="btnText">
+        Create Account
+    </span>
+
+    <span id="loader" class="loader"></span>
+
+</button>
+        <p>
+            Already have an account?
+            <a href="login.html">
+                Login
+            </a>
+        </p>
+
+    </div>
+   
+    
+
+<div id="popup" class="popup">
+
+    <div class="popup-box">
+
+        <div id="popupIcon" class="popup-icon">✓</div>
+
+        <h2 id="popupTitle">Success</h2>
+
+        <p id="popupMessage">Account Created Successfully</p>
+
+        <button id="popupBtn">OK</button>
+
+    </div>
+
+</div>
+
+    <script type="module" src="js/register.js"></script>
+
+</body>
+
+</html>
+

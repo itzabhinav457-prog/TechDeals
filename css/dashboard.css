@@ -1,0 +1,792 @@
+/* =====================================================
+   TECHDEALS ADMIN DASHBOARD
+   GOOGLE FONT
+===================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+
+/* =====================================================
+   CSS RESET
+===================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#0b1120;
+
+    color:#ffffff;
+
+    overflow-x:hidden;
+
+    min-height:100vh;
+
+    line-height:1.6;
+
+}
+
+
+/* =====================================================
+   ROOT COLORS
+===================================================== */
+
+:root{
+
+    --primary:#ff9800;
+
+    --primary-dark:#f57c00;
+
+    --sidebar:#111827;
+
+    --background:#0b1120;
+
+    --card:#172033;
+
+    --border:rgba(255,255,255,.08);
+
+    --text:#ffffff;
+
+    --text-light:#b7c0d0;
+
+    --shadow:0 20px 45px rgba(0,0,0,.35);
+
+    --radius:20px;
+
+}
+
+
+/* =====================================================
+   PREMIUM BACKGROUND
+===================================================== */
+
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    inset:0;
+
+    background:
+
+    radial-gradient(circle at 12% 12%,
+    rgba(255,152,0,.18),
+    transparent 28%),
+
+    radial-gradient(circle at 88% 82%,
+    rgba(255,152,0,.10),
+    transparent 30%),
+
+    radial-gradient(circle at 82% 15%,
+    rgba(255,255,255,.03),
+    transparent 20%);
+
+    pointer-events:none;
+
+    z-index:-1;
+
+}
+
+/* =====================================================
+   ADMIN LAYOUT
+===================================================== */
+
+.admin-layout{
+
+    display:flex;
+
+    min-height:100vh;
+
+}
+
+/* ==========================
+   MAIN CONTENT
+========================== */
+
+.admin-content{
+
+    flex:1;
+
+    margin-left:300px;
+
+    padding:40px;
+
+    min-height:100vh;
+
+}
+
+/* ==========================
+   SECTION SPACING
+========================== */
+
+section{
+
+    margin-top:35px;
+
+}
+
+/* =====================================================
+   SIDEBAR
+===================================================== */
+
+.admin-sidebar{
+
+    position:fixed;
+
+    left:0;
+    top:0;
+
+    width:300px;
+
+    height:100vh;
+
+    background:#111827;
+
+    border-right:1px solid var(--border);
+
+    display:flex;
+
+    flex-direction:column;
+
+    padding:30px;
+
+}
+
+/* ==========================
+   LOGO
+========================== */
+
+.sidebar-logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    font-size:30px;
+
+    font-weight:700;
+
+    color:var(--primary);
+
+    margin-bottom:45px;
+
+}
+
+.sidebar-logo i{
+
+    font-size:34px;
+
+}
+
+/* ==========================
+   PROFILE
+========================== */
+
+.admin-profile{
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+}
+
+.admin-avatar{
+
+    width:110px;
+
+    height:110px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    background:linear-gradient(
+        135deg,
+        var(--primary),
+        #ffb74d
+    );
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:42px;
+
+    font-weight:700;
+
+    color:#fff;
+
+    box-shadow:0 0 35px rgba(255,152,0,.35);
+
+}
+
+.admin-profile h3{
+
+    margin-top:18px;
+
+}
+
+.admin-profile p{
+
+    color:var(--text-light);
+
+    margin-top:6px;
+
+}
+
+/* =====================================================
+   SIDEBAR MENU
+===================================================== */
+
+.sidebar-menu{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+
+}
+
+.sidebar-menu a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:16px 18px;
+
+    border-radius:16px;
+
+    color:var(--text-light);
+
+    text-decoration:none;
+
+    font-size:16px;
+
+    font-weight:500;
+
+    transition:.35s;
+
+    border:1px solid transparent;
+
+}
+
+.sidebar-menu a i{
+
+    width:24px;
+
+    text-align:center;
+
+    font-size:18px;
+
+}
+
+/* Hover */
+
+.sidebar-menu a:hover{
+
+    background:rgba(255,152,0,.12);
+
+    color:#fff;
+
+    border-color:rgba(255,152,0,.35);
+
+    transform:translateX(6px);
+
+}
+
+/* Active */
+
+.sidebar-menu a.active{
+
+    background:linear-gradient(
+        135deg,
+        var(--primary),
+        #ffb74d
+    );
+
+    color:#fff;
+
+    box-shadow:0 10px 25px rgba(255,152,0,.30);
+
+}
+
+.sidebar-menu a.active i{
+
+    color:#fff;
+
+}
+
+/* ==========================
+   BOTTOM MENU
+========================== */
+
+.sidebar-bottom{
+
+    margin-top:auto;
+
+    padding-top:30px;
+
+    border-top:1px solid var(--border);
+
+}
+
+.sidebar-bottom a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:16px;
+
+    color:#ffb74d;
+
+    text-decoration:none;
+
+    border-radius:14px;
+
+    transition:.3s;
+
+}
+
+.sidebar-bottom a:hover{
+
+    background:rgba(255,0,0,.10);
+
+    color:#ff4d4d;
+
+}
+
+/* =====================================================
+   DASHBOARD HEADER
+===================================================== */
+
+.dashboard-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:40px;
+
+}
+
+.dashboard-header h1{
+
+    font-size:42px;
+
+    font-weight:700;
+
+    margin-bottom:8px;
+
+}
+
+.dashboard-header p{
+
+    color:var(--text-light);
+
+    font-size:16px;
+
+}
+
+/* Small info badge */
+
+.header-badge{
+
+    padding:10px 18px;
+
+    border-radius:30px;
+
+    background:rgba(255,152,0,.12);
+
+    color:var(--primary);
+
+    font-weight:600;
+
+    border:1px solid rgba(255,152,0,.25);
+
+}
+
+/* =====================================================
+   STATISTICS
+===================================================== */
+
+.stats-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+
+    gap:25px;
+
+}
+
+.stat-card{
+
+    background:var(--card);
+
+    border-radius:20px;
+
+    padding:28px;
+
+    border:1px solid var(--border);
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+    transition:.35s;
+
+    box-shadow:var(--shadow);
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:rgba(255,152,0,.30);
+
+}
+
+.stat-icon{
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:18px;
+
+    background:linear-gradient(
+        135deg,
+        var(--primary),
+        #ffb74d
+    );
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#fff;
+
+    font-size:28px;
+
+    flex-shrink:0;
+
+}
+
+.stat-card h4{
+
+    color:var(--text-light);
+
+    font-weight:500;
+
+    margin-bottom:8px;
+
+}
+
+.stat-card h2{
+
+    font-size:34px;
+
+}
+
+/* =====================================================
+   QUICK ACTIONS
+===================================================== */
+
+.quick-actions{
+
+    margin-top:45px;
+
+}
+
+.quick-actions h2{
+
+    font-size:28px;
+
+    margin-bottom:25px;
+
+    font-weight:700;
+
+}
+
+.action-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:25px;
+
+}
+
+.action-card{
+
+    background:var(--card);
+
+    border:1px solid var(--border);
+
+    border-radius:20px;
+
+    padding:30px;
+
+    text-decoration:none;
+
+    color:white;
+
+    transition:.35s;
+
+    box-shadow:var(--shadow);
+
+}
+
+.action-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:rgba(255,152,0,.35);
+
+    box-shadow:0 25px 45px rgba(0,0,0,.45);
+
+}
+
+.action-card i{
+
+    width:65px;
+
+    height:65px;
+
+    border-radius:16px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(
+        135deg,
+        var(--primary),
+        #ffb74d
+    );
+
+    font-size:28px;
+
+    margin-bottom:20px;
+
+}
+
+.action-card h3{
+
+    font-size:22px;
+
+    margin-bottom:10px;
+
+}
+
+.action-card p{
+
+    color:var(--text-light);
+
+    line-height:1.7;
+
+}
+
+/* =====================================================
+   DASHBOARD PANEL
+===================================================== */
+
+.dashboard-panel{
+
+    margin-top:45px;
+
+    background:var(--card);
+
+    border:1px solid var(--border);
+
+    border-radius:22px;
+
+    padding:35px;
+
+    box-shadow:var(--shadow);
+
+}
+
+.dashboard-panel h2{
+
+    font-size:28px;
+
+    margin-bottom:18px;
+
+}
+
+.dashboard-panel p{
+
+    color:var(--text-light);
+
+    line-height:1.9;
+
+}
+
+/* =====================================================
+   BUTTONS
+===================================================== */
+
+button{
+
+    padding:14px 28px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:linear-gradient(
+        135deg,
+        var(--primary),
+        #ffb74d
+    );
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 15px 35px rgba(255,152,0,.35);
+
+}
+
+/* =====================================================
+   SCROLLBAR
+===================================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#111827;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:linear-gradient(
+        var(--primary),
+        #ffb74d
+    );
+
+    border-radius:30px;
+
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media(max-width:992px){
+
+.admin-sidebar{
+
+    width:90px;
+
+    padding:20px;
+
+}
+
+.sidebar-logo span,
+.admin-profile h3,
+.admin-profile p,
+.sidebar-menu a span,
+.sidebar-bottom a span{
+
+    display:none;
+
+}
+
+.admin-content{
+
+    margin-left:90px;
+
+}
+
+.action-grid,
+.stats-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.admin-sidebar{
+
+    position:relative;
+
+    width:100%;
+
+    height:auto;
+
+}
+
+.admin-content{
+
+    margin-left:0;
+
+    padding:20px;
+
+}
+
+.dashboard-header{
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+    gap:20px;
+
+}
+
+}

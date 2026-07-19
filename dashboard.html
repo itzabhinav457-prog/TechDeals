@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard | TechDeals</title>
+
+<link rel="stylesheet" href="css/dashboard.css">
+
+<!-- Font Awesome -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Animated Background -->
+
+<div class="bg-circle one"></div>
+<div class="bg-circle two"></div>
+<div class="bg-circle three"></div>
+
+<!-- Dashboard -->
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            ⚡ TechDeals
+
+        </div>
+
+        <!-- User -->
+
+        <div class="user-box">
+
+            <img
+            id="profileImage"
+            src="https://ui-avatars.com/api/?name=User&background=ff9800&color=fff&size=128">
+
+            <h3 id="userName">
+
+                Loading...
+
+            </h3>
+
+            <p id="userEmail">
+
+                Loading...
+
+            </p>
+
+        </div>
+
+        <!-- Navigation -->
+
+        <nav>
+
+            <ul>
+
+                <li class="active">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    Dashboard
+
+                </li>
+
+                <li>
+
+                    <i class="fa-solid fa-user"></i>
+
+                    Profile
+
+                </li>
+
+                <li>
+
+                    <i class="fa-solid fa-heart"></i>
+
+                    Wishlist
+
+                </li>
+
+                <li>
+
+                    <i class="fa-solid fa-box"></i>
+
+                    Orders
+
+                </li>
+
+                <li>
+
+                    <i class="fa-solid fa-gear"></i>
+
+                    Settings
+
+                </li>
+
+                <li>
+
+                    <i class="fa-solid fa-lock"></i>
+
+                    Security
+
+                </li>
+
+                <li id="logoutBtn">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    Logout
+
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </aside>
+
+    <!-- Main -->
+
+    <main class="main-content">
+
+        <h1>
+
+            Welcome Back 👋
+
+        </h1>
+
+        <p>
+
+            Manage your TechDeals account from one place.
+
+        </p>
+
+        <!-- Cards -->
+
+       <!-- Cards -->
+
+<div class="cards">
+
+    <div class="card">
+
+        <i class="fa-solid fa-heart"></i>
+
+        <h2>Wishlist</h2>
+
+        <span id="wishlistCount">0</span>
+
+    </div>
+
+    <div class="card">
+
+        <i class="fa-solid fa-box"></i>
+
+        <h2>Orders</h2>
+
+        <span id="orderCount">0</span>
+
+    </div>
+
+    <div class="card">
+
+        <i class="fa-solid fa-laptop"></i>
+
+        <h2>Products</h2>
+
+        <span id="totalProducts">0</span>
+
+    </div>
+
+</div>
+           
+
+        <!-- Welcome -->
+
+        <div class="welcome-box">
+
+            <h2>
+
+                🚀 Welcome to TechDeals Dashboard
+
+            </h2>
+
+            <p>
+
+                This is your personal dashboard.
+
+                Here you can manage your profile,
+                wishlist, orders,
+                settings and security.
+
+            </p>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script type="module" src="js/dashboard.js"></script>
+
+</body>
+
+</html>

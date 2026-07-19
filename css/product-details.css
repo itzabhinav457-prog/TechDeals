@@ -1,0 +1,241 @@
+/* ==========================================
+   PRODUCT DETAILS PAGE
+========================================== */
+
+.product-details{
+
+    max-width:1400px;
+
+    margin:60px auto;
+
+    padding:20px;
+
+}
+
+/* ==========================================
+   DETAILS CARD
+========================================== */
+
+.details-card{
+
+    display:flex;
+
+    gap:50px;
+
+    background:#1c1c1c;
+
+    border-radius:22px;
+
+    padding:35px;
+
+    box-shadow:0 10px 35px rgba(0,0,0,.35);
+
+}
+
+/* ==========================================
+   PRODUCT IMAGE
+========================================== */
+
+.details-card img{
+
+    width:420px;
+
+    height:420px;
+
+    object-fit:contain;
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:18px;
+
+    transition:.35s;
+
+}
+
+.details-card img:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* ==========================================
+   PRODUCT INFO
+========================================== */
+
+.details-info{
+
+    flex:1;
+
+}
+
+.details-info h1{
+
+    font-size:38px;
+
+    color:white;
+
+    margin-bottom:20px;
+
+}
+
+.details-info h2{
+
+    font-size:34px;
+
+    color:#ff9800;
+
+    margin-bottom:20px;
+
+}
+
+.details-info p{
+
+    color:#cccccc;
+
+    line-height:1.8;
+
+    margin-bottom:25px;
+
+}
+
+/* ==========================================
+   DEAL BADGE
+========================================== */
+
+.deal-badge{
+
+    display:inline-block;
+
+    background:#ff5722;
+
+    color:white;
+
+    padding:8px 16px;
+
+    border-radius:10px;
+
+    font-size:15px;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+}
+
+/* ==========================================
+   RATING
+========================================== */
+
+.rating{
+
+    color:#FFD54F;
+
+    font-size:20px;
+
+    margin-bottom:20px;
+
+}
+
+.rating span{
+
+    color:#bdbdbd;
+
+    font-size:16px;
+
+}
+
+/* ==========================================
+   AMAZON BUTTON
+========================================== */
+
+.details-info button{
+
+    padding:16px 35px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:linear-gradient(135deg,#ff9800,#ffb347);
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.details-info button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 30px rgba(255,152,0,.35);
+
+}
+
+/* ==========================================
+   SPECIFICATIONS
+========================================== */
+
+.specs{
+
+    list-style:none;
+
+    margin-top:35px;
+
+}
+
+.specs li{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:15px 18px;
+
+    margin-bottom:12px;
+
+    border-radius:12px;
+
+    background:#2a2a2a;
+
+    color:white;
+
+}
+
+.specs strong{
+
+    color:#ff9800;
+
+}
+
+/* ==========================================
+   RELATED PRODUCTS
+========================================== */
+
+.related-products{
+
+    margin-top:80px;
+
+}
+
+.related-products h2{
+
+    text-align:center;
+
+    font-size:40px;
+
+    margin-bottom:40px;
+
+    color:white;
+
+}
